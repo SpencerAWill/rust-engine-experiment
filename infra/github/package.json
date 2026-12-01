@@ -12,6 +12,6 @@
   },
   "dependencies": {
     "@pulumi/github": "6.15.1",
-    "@pulumi/pulumi": "3.276.0"
+    "@pulumi/pulumi": "3.277.0"
   }
 }
